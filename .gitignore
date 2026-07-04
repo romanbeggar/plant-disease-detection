@@ -1,0 +1,49 @@
+# Виртуальное окружение
+venv/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Веса моделей (тяжелые файлы)
+*.pth
+*.pt
+*.onnx
+
+# Датасет
+PlantVillage/train/
+PlantVillage/valid/
+PlantVillage/test/
+
+# Результаты обучения
+reports/
+evaluation_results/
+training_results.json
+training_report.txt
+training_report.pdf
+training_results.csv
+history.json
+report_*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
